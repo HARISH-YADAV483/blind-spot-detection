@@ -1,0 +1,9 @@
+{
+  "name": "ISM330DHCX",
+  "author": "Motorcycle Blind-Spot Project",
+  "pins": [ "VCC", "GND", "SDA", "SCL" ],
+  "controls": [
+    { "id": "roll_deg",   "label": "Bike Roll / Lean (deg)", "type": "range", "min": -45, "max": 45, "step": 1 },
+    { "id": "gyro_x_dps", "label": "Roll Rate Gyro X (dps)", "type": "range", "min": -60, "max": 60, "step": 1 }
+  ]
+}

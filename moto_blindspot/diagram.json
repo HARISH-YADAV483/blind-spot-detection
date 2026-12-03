@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "author": "Motorcycle Blind-Spot Detection (ISM330DHCX + AWR1843AOP)",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-s3-devkitc-1", "id": "esp", "top": 70, "left": 180, "attrs": {} },
+    { "type": "chip-ism330dhcx", "id": "imu1", "top": 120, "left": -100, "attrs": {} },
+    { "type": "chip-awr1843aop", "id": "radar1", "top": -60, "left": -100, "attrs": {} },
+    { "type": "wokwi-neopixel", "id": "ledL", "top": -40, "left": 140, "attrs": {} },
+    { "type": "wokwi-neopixel", "id": "ledR", "top": -40, "left": 290, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "btnL", "top": 340, "left": 70, "attrs": { "color": "blue", "label": "Mic Left" } },
+    { "type": "wokwi-pushbutton", "id": "btnB", "top": 340, "left": 195, "attrs": { "color": "yellow", "label": "Mic Back" } },
+    { "type": "wokwi-pushbutton", "id": "btnR", "top": 340, "left": 320, "attrs": { "color": "blue", "label": "Mic Right" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "imu1:VCC", "esp:3V3.1", "red", [ "v0" ] ],
+    [ "imu1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "imu1:SDA", "esp:8", "green", [ "v0" ] ],
+    [ "imu1:SCL", "esp:9", "yellow", [ "v0" ] ],
+    [ "radar1:VCC", "esp:5V", "red", [ "v0" ] ],
+    [ "radar1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "radar1:TX", "esp:18", "orange", [ "v0" ] ],
+    [ "radar1:RX", "esp:19", "purple", [ "v0" ] ],
+    [ "ledL:VDD", "esp:5V", "red", [ "v0" ] ],
+    [ "ledL:VSS", "esp:GND.1", "black", [ "v0" ] ],
+    [ "ledL:DIN", "esp:10", "cyan", [ "v0" ] ],
+    [ "ledL:DOUT", "ledR:DIN", "cyan", [ "v0" ] ],
+    [ "ledR:VDD", "esp:5V", "red", [ "v0" ] ],
+    [ "ledR:VSS", "esp:GND.2", "black", [ "v0" ] ],
+    [ "btnL:1.l", "esp:15", "blue", [ "v0" ] ],
+    [ "btnL:2.l", "esp:GND.1", "black", [ "v0" ] ],
+    [ "btnB:1.l", "esp:16", "gold", [ "v0" ] ],
+    [ "btnB:2.l", "esp:GND.2", "black", [ "v0" ] ],
+    [ "btnR:1.l", "esp:17", "blue", [ "v0" ] ],
+    [ "btnR:2.l", "esp:GND.2", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
