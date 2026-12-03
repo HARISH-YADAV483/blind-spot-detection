@@ -1,0 +1,13 @@
+{
+  "status": "trained",
+  "model_path": "/Users/karanyadav/Desktop/horn ml/artifacts/horn_classifier.keras",
+  "train_count": 604,
+  "validation_count": 152,
+  "best_validation_loss": 0.5411539077758789,
+  "best_validation_accuracy": 0.6973684430122375,
+  "class_weights": {
+    "not-horn": 1.0,
+    "horn": 1.0
+  },
+  "test_data_used": false
+}

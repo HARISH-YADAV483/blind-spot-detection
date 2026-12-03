@@ -1,0 +1,44 @@
+{
+  "sample_count": 324,
+  "threshold": 0.5,
+  "accuracy": 0.6944444444444444,
+  "precision_horn": 0.7368421052631579,
+  "recall_horn": 0.6049382716049383,
+  "f1_horn": 0.6644067796610169,
+  "confusion_matrix": [
+    [
+      127,
+      35
+    ],
+    [
+      64,
+      98
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "not-horn",
+    "horn"
+  ],
+  "per_class": {
+    "not-horn": {
+      "precision": 0.6649214659685864,
+      "recall": 0.7839506172839507,
+      "f1": 0.7195467422096318,
+      "support": 162
+    },
+    "horn": {
+      "precision": 0.7368421052631579,
+      "recall": 0.6049382716049383,
+      "f1": 0.6644067796610169,
+      "support": 162
+    }
+  },
+  "inference_time": {
+    "mean_ms_per_clip": 4.324161275117485,
+    "median_ms_per_clip": 4.298729007132351,
+    "p95_ms_per_clip": 4.483791900565848,
+    "timed_clip_count": 324,
+    "measurement": "host-side model call; excludes WAV loading and preprocessing"
+  },
+  "data_split": "held-out test CSV; do not use these results to select or tune the model"
+}

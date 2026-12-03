@@ -1,0 +1,16 @@
+{
+  "input_representation": "raw_mono_pcm_waveform",
+  "sample_rate_hz": 16000,
+  "clip_duration_seconds": 1.0,
+  "sample_count": 16000,
+  "channels": 1,
+  "resampling": "linear interpolation",
+  "short_clip_handling": "zero-pad at end",
+  "long_clip_handling": "center-crop",
+  "amplitude_handling": "PCM full-scale conversion; no per-clip peak normalization",
+  "threshold": 0.5,
+  "labels": {
+    "0": "not-horn",
+    "1": "horn"
+  }
+}

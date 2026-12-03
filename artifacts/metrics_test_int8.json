@@ -1,0 +1,45 @@
+{
+  "sample_count": 324,
+  "threshold": 0.5,
+  "accuracy": 0.6882716049382716,
+  "precision_horn": 0.732824427480916,
+  "recall_horn": 0.5925925925925926,
+  "f1_horn": 0.6552901023890786,
+  "confusion_matrix": [
+    [
+      127,
+      35
+    ],
+    [
+      66,
+      96
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "not-horn",
+    "horn"
+  ],
+  "per_class": {
+    "not-horn": {
+      "precision": 0.6580310880829016,
+      "recall": 0.7839506172839507,
+      "f1": 0.7154929577464789,
+      "support": 162
+    },
+    "horn": {
+      "precision": 0.732824427480916,
+      "recall": 0.5925925925925926,
+      "f1": 0.6552901023890786,
+      "support": 162
+    }
+  },
+  "inference_time": {
+    "mean_ms_per_clip": 0.18646786176961744,
+    "median_ms_per_clip": 0.18414549413137138,
+    "p95_ms_per_clip": 0.20425623806659127,
+    "timed_clip_count": 324,
+    "measurement": "host TFLite CPU invoke plus tensor copy; excludes WAV loading and quantization"
+  },
+  "model_format": "fully quantized int8 TFLite",
+  "data_split": "held-out test CSV; do not use these results to select or tune the model"
+}

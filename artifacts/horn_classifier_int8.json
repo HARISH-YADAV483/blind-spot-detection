@@ -1,0 +1,32 @@
+{
+  "model_path": "/Users/karanyadav/Desktop/horn ml/artifacts/horn_classifier_int8.tflite",
+  "size_bytes": 13400,
+  "input": {
+    "name": "serving_default_waveform:0",
+    "shape": [
+      1,
+      16000,
+      1
+    ],
+    "dtype": "<class 'numpy.int8'>",
+    "quantization": [
+      0.0024303554091602564,
+      -8
+    ]
+  },
+  "output": {
+    "name": "StatefulPartitionedCall_1:0",
+    "shape": [
+      1,
+      1
+    ],
+    "dtype": "<class 'numpy.int8'>",
+    "quantization": [
+      0.00390625,
+      -128
+    ]
+  },
+  "representative_training_samples": 100,
+  "calibration_source": "training partition only; excludes validation and test rows",
+  "deployment_note": "Confirm operator support, arena memory, latency, and accuracy on the target ESP32-S3 before deployment."
+}

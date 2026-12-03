@@ -1,0 +1,1002 @@
+{
+  "dataset_format": "CSV manifests referencing external audio files",
+  "audio_representation_in_csv": false,
+  "train": {
+    "path": "/Users/karanyadav/Desktop/horn ml/hornbase_train.csv",
+    "row_count": 756,
+    "columns": [
+      "file",
+      "class",
+      "class number"
+    ],
+    "label_counts": {
+      "horn": 378,
+      "not-horn": 378
+    },
+    "missing_csv_values": 0,
+    "missing_csv_values_by_column": {
+      "file": 0,
+      "class": 0,
+      "class number": 0
+    },
+    "label_mapping_consistent": true,
+    "exact_duplicate_rows": 0,
+    "duplicate_file_entries": 0,
+    "terminal_underscore_alias_groups": 74,
+    "rows_in_terminal_underscore_alias_groups": 148,
+    "audio_files_found": 756,
+    "audio_files_missing": 0,
+    "audio_rows_ambiguous": 0,
+    "ambiguous_audio_names": {},
+    "audio_root": "dataset"
+  },
+  "test": {
+    "path": "/Users/karanyadav/Desktop/horn ml/hornbase_test.csv",
+    "row_count": 324,
+    "columns": [
+      "file",
+      "class",
+      "class number"
+    ],
+    "label_counts": {
+      "horn": 162,
+      "not-horn": 162
+    },
+    "missing_csv_values": 0,
+    "missing_csv_values_by_column": {
+      "file": 0,
+      "class": 0,
+      "class number": 0
+    },
+    "label_mapping_consistent": true,
+    "exact_duplicate_rows": 0,
+    "duplicate_file_entries": 0,
+    "terminal_underscore_alias_groups": 13,
+    "rows_in_terminal_underscore_alias_groups": 26,
+    "audio_files_found": 324,
+    "audio_files_missing": 0,
+    "audio_rows_ambiguous": 0,
+    "ambiguous_audio_names": {},
+    "audio_root": "dataset"
+  },
+  "exact_filename_overlap_train_test": [],
+  "exact_filename_overlap_count": 0,
+  "potential_shared_recording_ids": [
+    {
+      "id": "c_10_a_l.wav",
+      "train_files": [
+        "C_10_A_L_.wav"
+      ],
+      "test_files": [
+        "C_10_A_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_10_a_s.wav",
+      "train_files": [
+        "C_10_A_S.wav"
+      ],
+      "test_files": [
+        "C_10_A_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_10_b_l.wav",
+      "train_files": [
+        "C_10_B_L.wav"
+      ],
+      "test_files": [
+        "C_10_B_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_10_b_v.wav",
+      "train_files": [
+        "C_10_B_V.wav"
+      ],
+      "test_files": [
+        "C_10_B_V_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_1_a_l.wav",
+      "train_files": [
+        "C_1_A_L_.wav"
+      ],
+      "test_files": [
+        "C_1_A_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_1_a_v.wav",
+      "train_files": [
+        "C_1_A_V_.wav"
+      ],
+      "test_files": [
+        "C_1_A_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_1_s_s.wav",
+      "train_files": [
+        "C_1_S_S.wav"
+      ],
+      "test_files": [
+        "C_1_S_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_1_s_v.wav",
+      "train_files": [
+        "C_1_S_V_.wav"
+      ],
+      "test_files": [
+        "C_1_S_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_2_b_l.wav",
+      "train_files": [
+        "C_2_B_L_.wav"
+      ],
+      "test_files": [
+        "C_2_B_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_2_b_v.wav",
+      "train_files": [
+        "C_2_B_V.wav"
+      ],
+      "test_files": [
+        "C_2_B_V_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_2_s_s.wav",
+      "train_files": [
+        "C_2_S_S.wav"
+      ],
+      "test_files": [
+        "C_2_S_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_2_s_v.wav",
+      "train_files": [
+        "C_2_S_V_.wav"
+      ],
+      "test_files": [
+        "C_2_S_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_3_a_l.wav",
+      "train_files": [
+        "C_3_A_L.wav"
+      ],
+      "test_files": [
+        "C_3_A_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_3_a_s.wav",
+      "train_files": [
+        "C_3_A_S.wav"
+      ],
+      "test_files": [
+        "C_3_A_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_3_b_l.wav",
+      "train_files": [
+        "C_3_B_L_.wav"
+      ],
+      "test_files": [
+        "C_3_B_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_3_b_s.wav",
+      "train_files": [
+        "C_3_B_S_.wav"
+      ],
+      "test_files": [
+        "C_3_B_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_3_s_l.wav",
+      "train_files": [
+        "C_3_S_L.wav"
+      ],
+      "test_files": [
+        "C_3_S_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_3_s_v.wav",
+      "train_files": [
+        "C_3_S_V_.wav"
+      ],
+      "test_files": [
+        "C_3_S_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_4_a_l.wav",
+      "train_files": [
+        "C_4_A_L_.wav"
+      ],
+      "test_files": [
+        "C_4_A_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_4_a_s.wav",
+      "train_files": [
+        "C_4_A_S_.wav"
+      ],
+      "test_files": [
+        "C_4_A_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_4_b_s.wav",
+      "train_files": [
+        "C_4_B_S.wav"
+      ],
+      "test_files": [
+        "C_4_B_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_4_b_v.wav",
+      "train_files": [
+        "C_4_B_V_.wav"
+      ],
+      "test_files": [
+        "C_4_B_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_5_b_l.wav",
+      "train_files": [
+        "C_5_B_L.wav"
+      ],
+      "test_files": [
+        "C_5_B_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_5_b_s.wav",
+      "train_files": [
+        "C_5_B_S_.wav"
+      ],
+      "test_files": [
+        "C_5_B_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_5_s_l.wav",
+      "train_files": [
+        "C_5_S_L_.wav"
+      ],
+      "test_files": [
+        "C_5_S_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_5_s_v.wav",
+      "train_files": [
+        "C_5_S_V_.wav"
+      ],
+      "test_files": [
+        "C_5_S_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_6_a_l.wav",
+      "train_files": [
+        "C_6_A_L_.wav"
+      ],
+      "test_files": [
+        "C_6_A_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_6_a_v.wav",
+      "train_files": [
+        "C_6_A_V.wav"
+      ],
+      "test_files": [
+        "C_6_A_V_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_6_b_l.wav",
+      "train_files": [
+        "C_6_B_L_.wav"
+      ],
+      "test_files": [
+        "C_6_B_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_6_b_v.wav",
+      "train_files": [
+        "C_6_B_V_.wav"
+      ],
+      "test_files": [
+        "C_6_B_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_7_a_l.wav",
+      "train_files": [
+        "C_7_A_L.wav"
+      ],
+      "test_files": [
+        "C_7_A_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_7_a_s.wav",
+      "train_files": [
+        "C_7_A_S_.wav"
+      ],
+      "test_files": [
+        "C_7_A_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_7_b_s.wav",
+      "train_files": [
+        "C_7_B_S_.wav"
+      ],
+      "test_files": [
+        "C_7_B_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_7_b_v.wav",
+      "train_files": [
+        "C_7_B_V_.wav"
+      ],
+      "test_files": [
+        "C_7_B_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_7_s_l.wav",
+      "train_files": [
+        "C_7_S_L.wav"
+      ],
+      "test_files": [
+        "C_7_S_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_7_s_s.wav",
+      "train_files": [
+        "C_7_S_S.wav"
+      ],
+      "test_files": [
+        "C_7_S_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_8_a_l.wav",
+      "train_files": [
+        "C_8_A_L_.wav"
+      ],
+      "test_files": [
+        "C_8_A_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_8_a_s.wav",
+      "train_files": [
+        "C_8_A_S.wav"
+      ],
+      "test_files": [
+        "C_8_A_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_8_b_s.wav",
+      "train_files": [
+        "C_8_B_S_.wav"
+      ],
+      "test_files": [
+        "C_8_B_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_8_b_v.wav",
+      "train_files": [
+        "C_8_B_V_.wav"
+      ],
+      "test_files": [
+        "C_8_B_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_8_s_l.wav",
+      "train_files": [
+        "C_8_S_L.wav"
+      ],
+      "test_files": [
+        "C_8_S_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_8_s_v.wav",
+      "train_files": [
+        "C_8_S_V.wav"
+      ],
+      "test_files": [
+        "C_8_S_V_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_9_a_l.wav",
+      "train_files": [
+        "C_9_A_L.wav"
+      ],
+      "test_files": [
+        "C_9_A_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_9_a_v.wav",
+      "train_files": [
+        "C_9_A_V_.wav"
+      ],
+      "test_files": [
+        "C_9_A_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_9_b_l.wav",
+      "train_files": [
+        "C_9_B_L.wav"
+      ],
+      "test_files": [
+        "C_9_B_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "c_9_b_s.wav",
+      "train_files": [
+        "C_9_B_S_.wav"
+      ],
+      "test_files": [
+        "C_9_B_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_10_a_s.wav",
+      "train_files": [
+        "J_10_A_S.wav"
+      ],
+      "test_files": [
+        "J_10_A_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_10_a_v.wav",
+      "train_files": [
+        "J_10_A_V_.wav"
+      ],
+      "test_files": [
+        "J_10_A_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_10_b_s.wav",
+      "train_files": [
+        "J_10_B_S.wav"
+      ],
+      "test_files": [
+        "J_10_B_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_10_b_v.wav",
+      "train_files": [
+        "J_10_B_V.wav"
+      ],
+      "test_files": [
+        "J_10_B_V_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_10_s_s.wav",
+      "train_files": [
+        "J_10_S_S_.wav"
+      ],
+      "test_files": [
+        "J_10_S_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_10_s_v.wav",
+      "train_files": [
+        "J_10_S_V.wav"
+      ],
+      "test_files": [
+        "J_10_S_V_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_1_a_l.wav",
+      "train_files": [
+        "J_1_A_L.wav"
+      ],
+      "test_files": [
+        "J_1_A_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_1_a_s.wav",
+      "train_files": [
+        "J_1_A_S_.wav"
+      ],
+      "test_files": [
+        "J_1_A_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_1_b_l.wav",
+      "train_files": [
+        "J_1_B_L_.wav"
+      ],
+      "test_files": [
+        "J_1_B_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_1_b_v.wav",
+      "train_files": [
+        "J_1_B_V_.wav"
+      ],
+      "test_files": [
+        "J_1_B_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_1_s_s.wav",
+      "train_files": [
+        "J_1_S_S_.wav"
+      ],
+      "test_files": [
+        "J_1_S_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_1_s_v.wav",
+      "train_files": [
+        "J_1_S_V_.wav"
+      ],
+      "test_files": [
+        "J_1_S_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_2_a_l.wav",
+      "train_files": [
+        "J_2_A_L_.wav"
+      ],
+      "test_files": [
+        "J_2_A_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_2_a_s.wav",
+      "train_files": [
+        "J_2_A_S.wav"
+      ],
+      "test_files": [
+        "J_2_A_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_2_b_l.wav",
+      "train_files": [
+        "J_2_B_L_.wav"
+      ],
+      "test_files": [
+        "J_2_B_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_2_b_s.wav",
+      "train_files": [
+        "J_2_B_S.wav"
+      ],
+      "test_files": [
+        "J_2_B_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_2_s_l.wav",
+      "train_files": [
+        "J_2_S_L_.wav"
+      ],
+      "test_files": [
+        "J_2_S_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_2_s_s.wav",
+      "train_files": [
+        "J_2_S_S.wav"
+      ],
+      "test_files": [
+        "J_2_S_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_3_b_l.wav",
+      "train_files": [
+        "J_3_B_L.wav"
+      ],
+      "test_files": [
+        "J_3_B_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_3_b_s.wav",
+      "train_files": [
+        "J_3_B_S_.wav"
+      ],
+      "test_files": [
+        "J_3_B_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_3_s_l.wav",
+      "train_files": [
+        "J_3_S_L_.wav"
+      ],
+      "test_files": [
+        "J_3_S_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_3_s_s.wav",
+      "train_files": [
+        "J_3_S_S.wav"
+      ],
+      "test_files": [
+        "J_3_S_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_4_b_s.wav",
+      "train_files": [
+        "J_4_B_S.wav"
+      ],
+      "test_files": [
+        "J_4_B_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_4_b_v.wav",
+      "train_files": [
+        "J_4_B_V_.wav"
+      ],
+      "test_files": [
+        "J_4_B_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_4_s_s.wav",
+      "train_files": [
+        "J_4_S_S_.wav"
+      ],
+      "test_files": [
+        "J_4_S_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_4_s_v.wav",
+      "train_files": [
+        "J_4_S_V.wav"
+      ],
+      "test_files": [
+        "J_4_S_V_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_5_a_s.wav",
+      "train_files": [
+        "J_5_A_S_.wav"
+      ],
+      "test_files": [
+        "J_5_A_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_5_a_v.wav",
+      "train_files": [
+        "J_5_A_V.wav"
+      ],
+      "test_files": [
+        "J_5_A_V_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_6_b_l.wav",
+      "train_files": [
+        "J_6_B_L.wav"
+      ],
+      "test_files": [
+        "J_6_B_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_6_b_v.wav",
+      "train_files": [
+        "J_6_B_V.wav"
+      ],
+      "test_files": [
+        "J_6_B_V_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_7_a_l.wav",
+      "train_files": [
+        "J_7_A_L_.wav"
+      ],
+      "test_files": [
+        "J_7_A_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_7_a_s.wav",
+      "train_files": [
+        "J_7_A_S_.wav"
+      ],
+      "test_files": [
+        "J_7_A_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_7_b_l.wav",
+      "train_files": [
+        "J_7_B_L.wav"
+      ],
+      "test_files": [
+        "J_7_B_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_7_b_s.wav",
+      "train_files": [
+        "J_7_B_S.wav"
+      ],
+      "test_files": [
+        "J_7_B_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_7_s_l.wav",
+      "train_files": [
+        "J_7_S_L.wav"
+      ],
+      "test_files": [
+        "J_7_S_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_7_s_s.wav",
+      "train_files": [
+        "J_7_S_S.wav"
+      ],
+      "test_files": [
+        "J_7_S_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_8_a_l.wav",
+      "train_files": [
+        "J_8_A_L_.wav"
+      ],
+      "test_files": [
+        "J_8_A_L.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_8_a_s.wav",
+      "train_files": [
+        "J_8_A_S_.wav"
+      ],
+      "test_files": [
+        "J_8_A_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_8_b_l.wav",
+      "train_files": [
+        "J_8_B_L.wav"
+      ],
+      "test_files": [
+        "J_8_B_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_8_b_v.wav",
+      "train_files": [
+        "J_8_B_V.wav"
+      ],
+      "test_files": [
+        "J_8_B_V_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_8_s_l.wav",
+      "train_files": [
+        "J_8_S_L.wav"
+      ],
+      "test_files": [
+        "J_8_S_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_8_s_s.wav",
+      "train_files": [
+        "J_8_S_S.wav"
+      ],
+      "test_files": [
+        "J_8_S_S_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_9_a_l.wav",
+      "train_files": [
+        "J_9_A_L.wav"
+      ],
+      "test_files": [
+        "J_9_A_L_.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_9_a_v.wav",
+      "train_files": [
+        "J_9_A_V_.wav"
+      ],
+      "test_files": [
+        "J_9_A_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_9_b_s.wav",
+      "train_files": [
+        "J_9_B_S_.wav"
+      ],
+      "test_files": [
+        "J_9_B_S.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_9_b_v.wav",
+      "train_files": [
+        "J_9_B_V_.wav"
+      ],
+      "test_files": [
+        "J_9_B_V.wav"
+      ],
+      "labels_match": true
+    },
+    {
+      "id": "j_9_s_s.wav",
+      "train_files": [
+        "J_9_S_S_.wav"
+      ],
+      "test_files": [
+        "J_9_S_S.wav"
+      ],
+      "labels_match": true
+    }
+  ],
+  "potential_shared_recording_id_count": 93,
+  "notes": [
+    "CSV rows contain filenames and labels; they do not contain waveforms or pre-extracted acoustic features.",
+    "The test manifest is inspected for data quality only. It is not used by the training script.",
+    "A terminal underscore is ignored for the potential shared-recording check and train/validation grouping; this naming similarity does not prove the WAV contents are identical."
+  ]
+}
